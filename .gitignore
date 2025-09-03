@@ -1,0 +1,7 @@
+# Carpetas de datos (no versionarlas)
+db-data
+n8n-data
+redis-data
+
+# Archivos de entorno
+.env
